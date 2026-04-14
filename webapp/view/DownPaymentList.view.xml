@@ -1,0 +1,146 @@
+<mvc:View
+    controllerName="agptgdownpayment.controller.DownPaymentList"
+    xmlns="sap.f"
+    xmlns:m="sap.m"
+    xmlns:core="sap.ui.core"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns:sfb="sap.ui.comp.smartfilterbar"
+    xmlns:smartTable="sap.ui.comp.smarttable"
+    xmlns:sv="sap.ui.comp.smartvariants"
+    height="100%"
+>
+    <DynamicPage
+        id="dynamicPage"
+        fitContent="true"
+    >
+        <title>
+            <DynamicPageTitle>
+                <heading>
+                    <m:Title
+                        text="Create Down Payment"
+                        level="H1"
+                    />
+                </heading>
+                <actions>
+                    <m:ToolbarSpacer />
+                    <m:Button
+                        icon="sap-icon://action"
+                        type="Transparent"
+                        press="onNext"
+                        tooltip="Share"
+                    />
+                    <m:Button
+                        icon="sap-icon://slim-arrow-down"
+                        type="Transparent"
+                        tooltip="More"
+                    />
+                </actions>
+            </DynamicPageTitle>
+        </title>
+
+        <header>
+            <DynamicPageHeader pinnable="true">
+                
+                    <sfb:SmartFilterBar
+                        id="InsmartFiletr"
+                        entitySet="ZI_DP_HEADER"
+                        enableBasicSearch="false"
+                        persistencyKey="InspectorFilterKey"
+                    >
+                        <sfb:controlConfiguration>
+                            <sfb:ControlConfiguration
+                                key="date"
+                                index="1"
+                                label="PO Date Range"
+                                visibleInAdvancedArea="true"
+                            >
+                                <sfb:customControl>
+                                    <m:DateRangeSelection
+                                        change="onDateChange"
+                                    />
+                                </sfb:customControl>
+                            </sfb:ControlConfiguration>
+                        </sfb:controlConfiguration>
+                    </sfb:SmartFilterBar>
+                
+            </DynamicPageHeader>
+        </header>
+
+        <content>
+            <m:IconTabBar
+                id="idIconTabBarMulti"
+                expanded="{device>/isNoPhone}"
+                select="onIconTabBarSelect"
+            >
+                <m:items>
+                    <m:IconTabFilter
+                        icon="sap-icon://credit-card"
+                        text="Downpayment Purchase Orders"
+                    >
+                        <smartTable:SmartTable
+                            id="idDownpaymentList"
+                            entitySet="ZI_DP_HEADER"
+                            smartFilterId="InsmartFiletr"
+                            useExportToExcel="true"
+                            useVariantManagement="true"
+                            useTablePersonalisation="true"
+                            header="List of Purchase Orders"
+                            showRowCount="true"
+                            enableAutoBinding="true"
+                            tableType="ResponsiveTable"
+                            requestAtLeastFields="name1"
+                            enableAutoColumnWidth="true"
+                        >
+                            <m:Table
+                                id="innerInspectorTable"
+                                sticky="HeaderToolbar,ColumnHeaders"
+                                growing="true"
+                                growingScrollToLoad="true"
+                            >
+                                <m:columns>
+                                    <m:Column id="col_bukrs" width="23rem">
+                                        <m:customData>
+                                            <core:CustomData
+                                                key="p13nData"
+                                                value='\{"columnKey": "bukrs", "leadingProperty": "bukrs", "columnIndex": 4\}'
+                                            />
+                                        </m:customData>
+                                        <m:Text text="Company" />
+                                    </m:Column>
+                                </m:columns>
+                                <m:items>
+                                    <m:ColumnListItem
+                                        type="Navigation"
+                                        press="onRowPress"
+                                    >
+                                        <m:cells>
+                                            <m:HBox
+                                                alignItems="Center"
+                                                justifyContent="Start"
+                                            >
+                                                <m:Avatar displaySize="XS" />
+                                                <m:Text
+                                                    class="sapUiTinyMarginBegin"
+                                                    text="{bukrs}"
+                                                />
+                                                <m:Text
+                                                    class="sapUiTinyMarginBegin"
+                                                    text="{name1}"
+                                                />
+                                            </m:HBox>
+                                        </m:cells>
+                                    </m:ColumnListItem>
+                                </m:items>
+                            </m:Table>
+                        </smartTable:SmartTable>
+                    </m:IconTabFilter>
+                    <m:IconTabFilter
+                        key="approved"
+                        icon="sap-icon://it-host"
+                        text="Proforma Invoices"
+                    />
+                </m:items>
+            </m:IconTabBar>
+        </content>
+    </DynamicPage>
+</mvc:View>

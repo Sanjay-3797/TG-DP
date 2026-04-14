@@ -1,0 +1,388 @@
+<mvc:View
+    xmlns:unified="sap.ui.unified"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.uxap"
+    xmlns:layout="sap.ui.layout"
+    xmlns:m="sap.m"
+    controllerName="agptgdownpayment.controller.DownPaymentObj"
+    xmlns:f="sap.ui.layout.form"
+    xmlns:core="sap.ui.core"
+    xmlns:smartTable="sap.ui.comp.smarttable"
+    height="100%"
+>
+    <ObjectPageLayout
+        id="ObjectPageLayout"
+        enableLazyLoading="true"
+        useIconTabBar="false"
+        showTitleInHeaderContent="false"
+        upperCaseAnchorBar="false"
+        showFooter="true"
+    >
+        <headerTitle>
+            <ObjectPageDynamicHeaderTitle>
+                <breadcrumbs>
+                    <m:Breadcrumbs
+                        id="breadcrumbsIdsssc"
+                        currentLocationText="Purchase Order - Details"
+                    >
+                        <m:Link
+                            text="Purchase Order List"
+                            press="onNavBack"
+                        />
+                    </m:Breadcrumbs>
+                </breadcrumbs>
+                <expandedHeading>
+                    <m:Title
+                        text="{headerModel>/ebeln}"
+                        wrapping="true"
+                    />
+                </expandedHeading>
+                <actions />
+            </ObjectPageDynamicHeaderTitle>
+        </headerTitle>
+
+        <headerContent>
+            <m:FlexBox
+                wrap="Wrap"
+                fitContainer="true"
+            >
+                <m:Image
+                    src="./Images/PO.png"
+                    height="6rem"
+                />
+
+                <layout:VerticalLayout class="sapUiTinyMarginBeginEnd">
+                    <m:Title
+                        text="Downpayment Type:"
+                        class="sapUiSmallMarginTopBottom"
+                    />
+                    <m:Title text="PO Date:" />
+                </layout:VerticalLayout>
+
+                <layout:VerticalLayout class="sapUiTinyMarginBeginEnd">
+                    <m:Title
+                        text="{headerModel>/downpayment_type}"
+                        class="sapUiSmallMarginTopBottom"
+                    />
+                    <m:Title
+                        text="{path: 'headerModel>/bedat', type: 'sap.ui.model.type.Date', formatOptions: {pattern: 'dd-MM-yyyy'}}"
+                    />
+                </layout:VerticalLayout>
+
+                <layout:VerticalLayout class="sapUiTinyMarginBeginEnd">
+                    <m:Title
+                        text="Total PO Value:"
+                        class="sapUiSmallMarginTopBottom"
+                    />
+                    <m:Title text="Downpayment Amount:" />
+                </layout:VerticalLayout>
+                <layout:VerticalLayout class="sapUiTinyMarginBeginEnd">
+                    <m:Title
+                        text="-------"
+                        class="sapUiSmallMarginTopBottom"
+                    />
+                    <m:Title text="{headerModel>/totaldownpaymentamount}" />
+                </layout:VerticalLayout>
+                <layout:VerticalLayout class="sapUiTinyMarginBeginEnd">
+                    <m:Title
+                        text="Remaining Downpayment:"
+                        class="sapUiSmallMarginTopBottom"
+                    />
+                    <m:Title text="Downpayment %:" />
+                </layout:VerticalLayout>
+                <layout:VerticalLayout class="sapUiTinyMarginBeginEnd">
+                    <m:Title
+                        text="-------"
+                        class="sapUiSmallMarginTopBottom"
+                    />
+                    <m:Title text="{headerModel>/dppct}" />
+                </layout:VerticalLayout>
+                <layout:VerticalLayout class="sapUiTinyMarginBeginEnd">
+                    <m:Title
+                        text="Company Code:"
+                        class="sapUiSmallMarginTopBottom"
+                    />
+                    <m:Title text="Buyer:" />
+                </layout:VerticalLayout>
+                <layout:VerticalLayout class="sapUiTinyMarginBeginEnd">
+                    <m:Title
+                        text="{headerModel>/bukrs}"
+                        class="sapUiSmallMarginTopBottom"
+                    />
+                    <m:Title
+                        text="{headerModel>/ekgrp} - {headerModel>/eknam}"
+                    />
+                </layout:VerticalLayout>
+            </m:FlexBox>
+        </headerContent>
+
+        <sections>
+            <ObjectPageSection
+                titleUppercase="false"
+                id="invDetails"
+                title="Invoice Details"
+            >
+                <subSections>
+                    <ObjectPageSubSection title="">
+                        <m:VBox>
+                            <f:SimpleForm
+                                editable="true"
+                                layout="ResponsiveGridLayout"
+                                labelSpanL="12"
+                                labelSpanM="12"
+                                labelSpanS="12"
+                                adjustLabelSpan="false"
+                                emptySpanL="0"
+                                emptySpanM="0"
+                                emptySpanS="0"
+                                columnsL="3"
+                                columnsM="3"
+                                singleContainerFullSize="true"
+                            >
+                                <f:content>
+                                    <m:VBox>
+                                        <m:Label
+                                            text="Proforma Invoice No:"
+                                            required="true"
+                                        />
+                                        <m:Input
+                                            value="{headerModel>/InvoiceNumber}"
+                                            editable="true"
+                                            change="onFieldLiveChange"
+                                        />
+                                    </m:VBox>
+                                    <m:VBox>
+                                        <m:Label
+                                            text="Invoice Date:"
+                                            required="true"
+                                        />
+                                        <m:DatePicker
+                                            value="{ path: 'headerModel>/InvoiceDate', 
+                                                     type: 'sap.ui.model.type.Date', 
+                                                     formatOptions: { pattern: 'dd-MM-yyyy' }
+                                                    }"
+                                            displayFormat="dd-MM-yyyy"
+                                            change="onFieldLiveChange"
+                                        />
+                                    </m:VBox>
+                                    <m:VBox>
+                                        <m:Label text="Downpayment Amount:" />
+                                        <m:Input
+                                            value="{headerModel>/downpaymentAmount}"
+                                            editable="false"
+                                        />
+                                    </m:VBox>
+                                    <m:VBox>
+                                        <m:Label
+                                            text="Attachment"
+                                            required="true"
+                                        />
+                                        <unified:FileUploader
+                                            width="100%"
+                                            id="idFileUploader"
+                                            name="myFileUpload"
+                                            sendXHR="true"
+                                            useMultipart="false"
+                                            uploadComplete="onUploadCompleted"
+                                            change="onFileChange"
+                                            sameFilenameAllowed="true"
+                                        />
+                                    </m:VBox>
+                                </f:content>
+                            </f:SimpleForm>
+                        </m:VBox>
+                    </ObjectPageSubSection>
+                </subSections>
+            </ObjectPageSection>
+            <ObjectPageSection
+                titleUppercase="false"
+                id="headers"
+                title="Downpayment Header Details"
+            >
+                <subSections>
+                    <ObjectPageSubSection title="">
+                        <m:Table
+                            id="headerTable"
+                            sticky="HeaderToolbar,ColumnHeaders"
+                            growing="true"
+                            growingScrollToLoad="true"
+                        >
+                            <m:columns>
+                                <m:Column>
+                                    <m:Text text="DP %" />
+                                </m:Column>
+                                <m:Column>
+                                    <m:Text text="Total Down Payment" />
+                                </m:Column>
+                                <m:Column>
+                                    <m:Text text="Remaining Down Payment" />
+                                </m:Column>
+                                <m:Column>
+                                    <m:Text text="Current Down Payment" />
+                                </m:Column>
+                            </m:columns>
+                            <m:items>
+                                <m:ColumnListItem>
+                                    <m:cells>
+                                        <m:Text text="{headerModel>/dppct}" />
+                                        <m:Text
+                                            text="{headerModel>/totaldownpaymentamount}"
+                                        />
+                                        <m:Text text="-------" />
+                                        <m:Input
+                                            value="{headerModel>/currentDPAmount}"
+                                            change="onFieldLiveChange"
+                                            editable="{= ${headerModel>/downpayment_type} === 'Compay code level' }"
+                                        />
+                                    </m:cells>
+                                </m:ColumnListItem>
+                            </m:items>
+                        </m:Table>
+                    </ObjectPageSubSection>
+                </subSections>
+            </ObjectPageSection>
+            <ObjectPageSection
+                titleUppercase="false"
+                id="items"
+                title="Item Details"
+            >
+                <subSections>
+                    <ObjectPageSubSection title="">
+                        <!-- <m:Table
+                            id="itemTable"
+                            growing="true"
+                            growingScrollToLoad="true"
+                            items="{itemModel>/}"
+                        >
+                            <m:columns>
+                                <m:Column>
+                                    <m:Text text="Item No" />
+                                </m:Column>
+                                <m:Column>
+                                    <m:Text text="Material Description" />
+                                </m:Column>
+                                <m:Column>
+                                    <m:Text text="Received Qty" />
+                                </m:Column>
+                                <m:Column>
+                                    <m:Text text="Ordered Qty" />
+                                </m:Column>
+                                <m:Column>
+                                    <m:Text text="Net Price" />
+                                </m:Column>
+                                <m:Column>
+                                    <m:Text text="Total Item Amount" />
+                                </m:Column>
+                                <m:Column>
+                                    <m:Text text="DP %" />
+                                </m:Column>
+                                <m:Column>
+                                    <m:Text text="Total Down Payment" />
+                                </m:Column>
+                            </m:columns>
+                            <m:items>
+                                <m:ColumnListItem>
+                                    <m:cells>
+                                        <m:Text text="{itemModel>ebelp}" />
+                                        <m:HBox>
+                                            <m:Text text="{itemModel>matnr}" />
+                                            <m:Text
+                                                class="sapUiTinyMarginBegin"
+                                                text="........."
+                                            />
+                                        </m:HBox>
+                                        <m:Text text="{itemModel>wemng}" />
+                                        <m:Text text="{itemModel>menge}" />
+                                        <m:Text text="........" />
+                                        <m:Text text="........" />
+                                        <m:Text text="{itemModel>dppct}" />
+                                        <m:Input
+                                            value="{itemModel>dpamt}"
+                                            editable="{= ${headerModel>/downpayment_type} === 'Plant Level' }"
+                                        />
+                                    </m:cells>
+                                </m:ColumnListItem>
+                            </m:items>
+                        </m:Table> -->
+
+                        <smartTable:SmartTable
+                        id="idItemsSmartTable"
+                            entitySet="zi_dp_item"
+                            tableType="ResponsiveTable"
+                            header="Line Items"
+                            showRowCount="true"
+                            enableAutoBinding="true"
+                            showDetailsButton="true"
+                            useExportToExcel="false"
+                            beforeRebindTable="onBeforeRebindItems"
+                            requestAtLeastFields="werks"
+                            showTablePersonalisation="false"
+                        >
+                            <m:Table mode="MultiSelect" selectionChange="onItemSelectionChange"/>
+                        </smartTable:SmartTable>
+                    </ObjectPageSubSection>
+                </subSections>
+            </ObjectPageSection>
+            <ObjectPageSection
+                titleUppercase="false"
+                id="history"
+                title="Down Payment History"
+            >
+                <subSections>
+                    <ObjectPageSubSection title="">
+                        <m:Table
+                            id="historyTable"
+                            growing="true"
+                            growingScrollToLoad="true"
+                            items="{itemModel>/}"
+                        >
+                            <m:columns>
+                                <m:Column>
+                                    <m:Text text="Proforma Invoice No" />
+                                </m:Column>
+                                <m:Column>
+                                    <m:Text text="Down Payment Amount" />
+                                </m:Column>
+                                <m:Column>
+                                    <m:Text text="Raised On" />
+                                </m:Column>
+                                <m:Column>
+                                    <m:Text text="Status" />
+                                </m:Column>
+                            </m:columns>
+
+                            <m:items>
+                                <m:ColumnListItem>
+                                    <m:cells>
+                                        <m:Text text="--------" />
+                                        <m:Text text="--------" />
+                                        <m:Text text="--------" />
+                                        <m:Text text="--------" />
+                                        <m:Text text="--------" />
+                                    </m:cells>
+                                </m:ColumnListItem>
+                            </m:items>
+                        </m:Table>
+                    </ObjectPageSubSection>
+                </subSections>
+            </ObjectPageSection>
+        </sections>
+        <footer>
+            <m:OverflowToolbar>
+                <m:ToolbarSpacer />
+                <m:Button
+                    icon="sap-icon://arrow-left"
+                    type="Default"
+                    text="Cancel"
+                    press="onNavBack"
+                />
+                <m:Button
+                    icon="sap-icon://add-activity"
+                    type="Emphasized"
+                    text="Create Proforma Invoice"
+                    press="onPressProformaCreate"
+                />
+            </m:OverflowToolbar>
+        </footer>
+    </ObjectPageLayout>
+</mvc:View>

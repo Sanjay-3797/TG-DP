@@ -1,0 +1,146 @@
+{
+    "_version": "1.28.0",
+    "sap.app": {
+        "id": "agptgdownpayment",
+        "type": "application",
+        "i18n": "i18n/i18n.properties",
+        "applicationVersion": {
+            "version": "0.0.1"
+        },
+        "title": "{{appTitle}}",
+        "description": "{{appDescription}}",
+        "resources": "resources.json",
+        "sourceTemplate": {
+            "id": "@sap/generator-fiori:basic",
+            "version": "1.21.0",
+            "toolsId": "7f644683-17c6-4e64-a255-92f11cd532f4"
+        },
+        "dataSources": {
+            "ZSB_DP_HEADER_VAN": {
+                "uri": "/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Annotations(TechnicalName='ZSB_DP_HEADER_VAN',Version='0001')/$value/",
+                "type": "ODataAnnotation",
+                "settings": {
+                    "localUri": "localService/mainService/ZSB_DP_HEADER_VAN.xml"
+                }
+            },
+            "mainService": {
+                "uri": "/sap/opu/odata/sap/ZSB_DP_HEADER/",
+                "type": "OData",
+                "settings": {
+                    "annotations": [
+                        "ZSB_DP_HEADER_VAN",
+                        "annotation"
+                    ],
+                    "localUri": "localService/mainService/metadata.xml",
+                    "odataVersion": "2.0"
+                }
+            },
+            "annotation": {
+                "type": "ODataAnnotation",
+                "uri": "annotations/annotation.xml",
+                "settings": {
+                    "localUri": "annotations/annotation.xml"
+                }
+            }
+        }
+    },
+    "sap.ui": {
+        "technology": "UI5",
+        "icons": {
+            "icon": "",
+            "favIcon": "",
+            "phone": "",
+            "phone@2": "",
+            "tablet": "",
+            "tablet@2": ""
+        },
+        "deviceTypes": {
+            "desktop": true,
+            "tablet": true,
+            "phone": true
+        }
+    },
+    "sap.ui5": {
+        "flexEnabled": false,
+        "dependencies": {
+            "minUI5Version": "1.84.1",
+            "libs": {
+                "sap.m": {},
+                "sap.ui.core": {}
+            }
+        },
+        "contentDensities": {
+            "compact": true,
+            "cozy": true
+        },
+        "models": {
+            "i18n": {
+                "type": "sap.ui.model.resource.ResourceModel",
+                "settings": {
+                    "bundleName": "agptgdownpayment.i18n.i18n"
+                }
+            },
+            "": {
+                "dataSource": "mainService",
+                "preload": true,
+                "settings": {}
+            }
+        },
+        "resources": {
+            "css": [
+                {
+                    "uri": "css/style.css"
+                }
+            ]
+        },
+        "routing": {
+            "config": {
+                "routerClass": "sap.m.routing.Router",
+                "viewType": "XML",
+                "async": true,
+                "viewPath": "agptgdownpayment.view",
+                "controlAggregation": "pages",
+                "controlId": "app",
+                "clearControlAggregation": false
+            },
+            "routes": [
+                {
+                    "name": "RouteDownPaymentList",
+                    "pattern": "",
+                    "target": [
+                        "TargetDownPaymentList"
+                    ]
+                },
+                {
+                    "name": "RouteDownPaymentObj",
+                    "pattern": "downobj/{ebeln}",
+                    "target": [
+                        "TargetDownPaymentObj"
+                    ]
+                }
+            ],
+            "targets": {
+                "TargetDownPaymentList": {
+                    "viewType": "XML",
+                    "transition": "slide",
+                    "clearControlAggregation": false,
+                    "viewId": "DownPaymentList",
+                    "viewName": "DownPaymentList"
+                },
+                "TargetDownPaymentObj": {
+                    "viewType": "XML",
+                    "transition": "slide",
+                    "clearControlAggregation": false,
+                    "viewId": "DownPaymentObj",
+                    "viewName": "DownPaymentObj"
+                }
+            }
+        },
+        "rootView": {
+            "viewName": "agptgdownpayment.view.App",
+            "type": "XML",
+            "async": true,
+            "id": "App"
+        }
+    }
+}

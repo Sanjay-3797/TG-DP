@@ -1,0 +1,298 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="1.0" xmlns:edmx="http://schemas.microsoft.com/ado/2007/06/edmx" xmlns:m="http://schemas.microsoft.com/ado/2007/08/dataservices/metadata" xmlns:sap="http://www.sap.com/Protocols/SAPData">
+    <edmx:Reference Uri="https://agpdevtg:44399/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_COMMON',Version='0001',SAP__Origin='')/$value" xmlns:edmx="http://docs.oasis-open.org/odata/ns/edmx">
+        <edmx:Include Namespace="com.sap.vocabularies.Common.v1" Alias="Common"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="https://agpdevtg:44399/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_CAPABILITIES',Version='0001',SAP__Origin='')/$value" xmlns:edmx="http://docs.oasis-open.org/odata/ns/edmx">
+        <edmx:Include Namespace="Org.OData.Capabilities.V1" Alias="Capabilities"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="https://agpdevtg:44399/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_COMMUNICATION',Version='0001',SAP__Origin='')/$value" xmlns:edmx="http://docs.oasis-open.org/odata/ns/edmx">
+        <edmx:Include Namespace="com.sap.vocabularies.Communication.v1" Alias="Communication"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="https://agpdevtg:44399/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_AGGREGATION',Version='0001',SAP__Origin='')/$value" xmlns:edmx="http://docs.oasis-open.org/odata/ns/edmx">
+        <edmx:Include Namespace="Org.OData.Aggregation.V1" Alias="Aggregation"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="https://agpdevtg:44399/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_PERSONALDATA',Version='0001',SAP__Origin='')/$value" xmlns:edmx="http://docs.oasis-open.org/odata/ns/edmx">
+        <edmx:Include Namespace="com.sap.vocabularies.PersonalData.v1" Alias="PersonalData"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="https://agpdevtg:44399/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_VALIDATION',Version='0001',SAP__Origin='')/$value" xmlns:edmx="http://docs.oasis-open.org/odata/ns/edmx">
+        <edmx:Include Namespace="Org.OData.Validation.V1" Alias="Validation"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="https://agpdevtg:44399/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_ANALYTICS',Version='0001',SAP__Origin='')/$value" xmlns:edmx="http://docs.oasis-open.org/odata/ns/edmx">
+        <edmx:Include Namespace="com.sap.vocabularies.Analytics.v1" Alias="Analytics"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="https://agpdevtg:44399/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_MEASURES',Version='0001',SAP__Origin='')/$value" xmlns:edmx="http://docs.oasis-open.org/odata/ns/edmx">
+        <edmx:Include Namespace="Org.OData.Measures.V1" Alias="Measures"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="https://agpdevtg:44399/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_UI',Version='0001',SAP__Origin='')/$value" xmlns:edmx="http://docs.oasis-open.org/odata/ns/edmx">
+        <edmx:Include Namespace="com.sap.vocabularies.UI.v1" Alias="UI"/>
+    </edmx:Reference>
+    <edmx:DataServices m:DataServiceVersion="2.0">
+        <Schema Namespace="cds_zsd_dp_header" xml:lang="en" sap:schema-version="1" xmlns="http://schemas.microsoft.com/ado/2008/09/edm">
+            <EntityType Name="I_CurrencyType" sap:label="Currency" sap:value-list="true" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Currency"/>
+                </Key>
+                <Property Name="Currency" Type="Edm.String" Nullable="false" MaxLength="5" sap:text="Currency_Text" sap:label="Currency" sap:quickinfo="Currency Key" sap:semantics="currency-code"/>
+                <Property Name="Currency_Text" Type="Edm.String" MaxLength="40" sap:label="Description" sap:creatable="false" sap:updatable="false"/>
+                <Property Name="Decimals" Type="Edm.Byte" sap:label="Decimal Places" sap:quickinfo="Number of decimal places"/>
+                <Property Name="CurrencyISOCode" Type="Edm.String" MaxLength="3" sap:display-format="UpperCase" sap:label="ISO Code" sap:quickinfo="ISO Currency Code"/>
+                <Property Name="AlternativeCurrencyKey" Type="Edm.String" MaxLength="3" sap:display-format="UpperCase" sap:label="Alternative Key"/>
+                <Property Name="IsPrimaryCurrencyForISOCrcy" Type="Edm.Boolean" sap:display-format="UpperCase" sap:label="Primary" sap:quickinfo="Primary SAP Currency Code for ISO Code"/>
+            </EntityType>
+            <EntityType Name="ZI_DP_HEADERType" sap:label="Header Data for Down payment" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="ebeln"/>
+                    <PropertyRef Name="werks"/>
+                </Key>
+                <Property Name="ebeln" Type="Edm.String" Nullable="false" MaxLength="10" sap:display-format="UpperCase" sap:label="Purchasing Document" sap:quickinfo="Purchasing Document Number"/>
+                <Property Name="werks" Type="Edm.String" Nullable="false" MaxLength="4" sap:display-format="UpperCase" sap:label="Plant"/>
+                <Property Name="bukrs" Type="Edm.String" MaxLength="4" sap:display-format="UpperCase" sap:label="Company Code"/>
+                <Property Name="name1" Type="Edm.String" MaxLength="30" sap:label="Name 1" sap:quickinfo="Name"/>
+                <Property Name="stras" Type="Edm.String" MaxLength="30" sap:label="Street and House No." sap:quickinfo="Street and House Number"/>
+                <Property Name="pstlz" Type="Edm.String" MaxLength="10" sap:display-format="UpperCase" sap:label="Postal Code"/>
+                <Property Name="ort01" Type="Edm.String" MaxLength="25" sap:label="City"/>
+                <Property Name="regio" Type="Edm.String" MaxLength="3" sap:display-format="UpperCase" sap:label="Region" sap:quickinfo="Region (State, Province, County)"/>
+                <Property Name="land1" Type="Edm.String" MaxLength="3" sap:display-format="UpperCase" sap:label="Country Key"/>
+                <Property Name="j_1bbranch" Type="Edm.String" MaxLength="4" sap:display-format="UpperCase" sap:label="Business Place"/>
+                <Property Name="bezei" Type="Edm.String" MaxLength="20" sap:label="Description"/>
+                <Property Name="bstyp" Type="Edm.String" MaxLength="1" sap:display-format="UpperCase" sap:label="Purch. Doc. Category" sap:quickinfo="Purchasing Document Category"/>
+                <Property Name="bedat" Type="Edm.DateTime" Precision="0" sap:display-format="Date" sap:label="Document Date" sap:quickinfo="Purchasing Document Date"/>
+                <Property Name="lifnr" Type="Edm.String" MaxLength="10" sap:display-format="UpperCase" sap:label="Supplier" sap:quickinfo="Vendor's account number"/>
+                <Property Name="ernam" Type="Edm.String" MaxLength="12" sap:display-format="UpperCase" sap:label="Created by" sap:quickinfo="Name of Person who Created the Object"/>
+                <Property Name="dptyp" Type="Edm.String" MaxLength="4" sap:display-format="UpperCase" sap:label="Down Payment" sap:quickinfo="Down Payment Indicator"/>
+                <Property Name="dpamt" Type="Edm.Decimal" Precision="12" Scale="3" sap:label="Down Payment Amount" sap:quickinfo="Down Payment Amount in Document Currency"/>
+                <Property Name="dppct" Type="Edm.Decimal" Precision="5" Scale="2" sap:label="Down Payment %" sap:quickinfo="Down Payment Percentage"/>
+                <Property Name="dpdat" Type="Edm.DateTime" Precision="0" sap:display-format="Date" sap:label="Due Date for DP" sap:quickinfo="Due Date for Down Payment"/>
+                <Property Name="downpayment_type" Type="Edm.String" MaxLength="17"/>
+                <Property Name="persnumber" Type="Edm.String" MaxLength="10" sap:display-format="UpperCase" sap:label="Person Number"/>
+                <Property Name="supname" Type="Edm.String" MaxLength="35" sap:label="Name" sap:quickinfo="Name 1"/>
+                <Property Name="adrnr" Type="Edm.String" MaxLength="10" sap:display-format="UpperCase" sap:label="Address"/>
+                <Property Name="ktokk" Type="Edm.String" MaxLength="4" sap:display-format="UpperCase" sap:label="Account group" sap:quickinfo="Vendor account group"/>
+                <Property Name="txt30" Type="Edm.String" MaxLength="30" sap:label="Name" sap:quickinfo="Account Group Name"/>
+                <Property Name="blart" Type="Edm.String" MaxLength="2" sap:display-format="UpperCase" sap:label="Document Type"/>
+                <Property Name="xdtch" Type="Edm.Boolean" sap:display-format="UpperCase" sap:label="Check Date" sap:quickinfo="Check Posting Date when Issuing Official Document Number"/>
+                <Property Name="kurst" Type="Edm.String" MaxLength="4" sap:display-format="UpperCase" sap:label="Exchange Rate Type for FC Documents" sap:quickinfo="Exchange Rate Type for Determining the Proposed Rate"/>
+                <Property Name="totaldownpaymentamount" Type="Edm.Decimal" Precision="12" Scale="3"/>
+                <NavigationProperty Name="to_Items" Relationship="cds_zsd_dp_header.assoc_32966B9BD999913C312A07FDC9EF23FD" FromRole="FromRole_assoc_32966B9BD999913C312A07FDC9EF23FD" ToRole="ToRole_assoc_32966B9BD999913C312A07FDC9EF23FD"/>
+            </EntityType>
+            <EntityType Name="zi_dp_itemType" sap:label="PO item Data" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="ebeln"/>
+                    <PropertyRef Name="ebelp"/>
+                    <PropertyRef Name="werks"/>
+                </Key>
+                <Property Name="ebeln" Type="Edm.String" Nullable="false" MaxLength="10" sap:display-format="UpperCase" sap:label="Purchasing Document" sap:quickinfo="Purchasing Document Number"/>
+                <Property Name="ebelp" Type="Edm.String" Nullable="false" MaxLength="5" sap:display-format="NonNegative" sap:label="Item" sap:quickinfo="Item Number of Purchasing Document"/>
+                <Property Name="werks" Type="Edm.String" Nullable="false" MaxLength="4" sap:display-format="UpperCase" sap:label="Plant"/>
+                <Property Name="matnr" Type="Edm.String" MaxLength="10" sap:display-format="UpperCase" sap:label="Material" sap:quickinfo="Material Number"/>
+                <Property Name="bukrs" Type="Edm.String" MaxLength="4" sap:display-format="UpperCase" sap:label="Company Code"/>
+                <Property Name="txz01" Type="Edm.String" MaxLength="40" sap:label="Short Text"/>
+                <Property Name="meins" Type="Edm.String" MaxLength="3" sap:label="Order Unit" sap:quickinfo="Purchase Order Unit of Measure" sap:semantics="unit-of-measure"/>
+                <Property Name="menge" Type="Edm.Decimal" Precision="13" Scale="3" sap:label="Order Quantity" sap:quickinfo="Purchase Order Quantity"/>
+                <Property Name="dptyp" Type="Edm.String" MaxLength="4" sap:display-format="UpperCase" sap:label="Down Payment" sap:quickinfo="Down Payment Indicator"/>
+                <Property Name="dpamt" Type="Edm.Decimal" Precision="12" Scale="3" sap:label="Down Payment Amount" sap:quickinfo="Down Payment Amount in Document Currency"/>
+                <Property Name="dppct" Type="Edm.Decimal" Precision="5" Scale="2" sap:label="Down Payment %" sap:quickinfo="Down Payment Percentage"/>
+                <Property Name="dpdat" Type="Edm.DateTime" Precision="0" sap:display-format="Date" sap:label="Due Date for DP" sap:quickinfo="Due Date for Down Payment"/>
+                <Property Name="msehl" Type="Edm.String" MaxLength="30" sap:label="UoM Text" sap:quickinfo="Unit of Measurement Text (Maximum 30 Characters)"/>
+                <Property Name="wemng" Type="Edm.Decimal" Precision="13" Scale="3" sap:label="Quantity delivered" sap:quickinfo="Quantity of goods received"/>
+                <NavigationProperty Name="toheader" Relationship="cds_zsd_dp_header.assoc_79C755ACE17AFDFE9B9FBC5B85FC562B" FromRole="FromRole_assoc_79C755ACE17AFDFE9B9FBC5B85FC562B" ToRole="ToRole_assoc_79C755ACE17AFDFE9B9FBC5B85FC562B"/>
+            </EntityType>
+            <EntityType Name="ZI_PURORDDOWNPAYMENTMNTRType" sap:label="Interface for down payment monitor" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="P_DisplayCurrency"/>
+                    <PropertyRef Name="PurchaseOrder"/>
+                    <PropertyRef Name="PurchaseOrderItem"/>
+                </Key>
+                <Property Name="P_DisplayCurrency" Type="Edm.String" Nullable="false" MaxLength="5" sap:label="Display Currency" sap:semantics="currency-code"/>
+                <Property Name="PurchaseOrder" Type="Edm.String" Nullable="false" MaxLength="10" sap:display-format="UpperCase" sap:label="Purchase Order" sap:quickinfo="Purchase Order Number"/>
+                <Property Name="PurchaseOrderItem" Type="Edm.String" Nullable="false" MaxLength="5" sap:display-format="NonNegative" sap:label="Item" sap:quickinfo="Item Number of Purchasing Document"/>
+                <Property Name="FormattedPurchaseOrderItem" Type="Edm.String" MaxLength="16" sap:label="Purchase Order Item"/>
+                <Property Name="Supplier" Type="Edm.String" MaxLength="10" sap:display-format="UpperCase" sap:label="Supplier"/>
+                <Property Name="SupplierName" Type="Edm.String" MaxLength="80" sap:label="Supplier Name"/>
+                <Property Name="MaterialGroup" Type="Edm.String" MaxLength="9" sap:display-format="UpperCase" sap:label="Material Group"/>
+                <Property Name="MaterialGroupName" Type="Edm.String" MaxLength="20" sap:label="Material Group Name"/>
+                <Property Name="Material" Type="Edm.String" MaxLength="10" sap:display-format="UpperCase" sap:label="Material" sap:quickinfo="Material Number"/>
+                <Property Name="MaterialName" Type="Edm.String" MaxLength="40" sap:label="Material Description"/>
+                <Property Name="PurchasingOrganization" Type="Edm.String" MaxLength="4" sap:display-format="UpperCase" sap:label="Purchasing Organization"/>
+                <Property Name="PurchasingOrganizationName" Type="Edm.String" MaxLength="20" sap:label="Purchasing Organization Name"/>
+                <Property Name="PurchasingGroup" Type="Edm.String" MaxLength="3" sap:display-format="UpperCase" sap:label="Purchasing Group"/>
+                <Property Name="PurchasingGroupName" Type="Edm.String" MaxLength="18" sap:label="Purchasing Group Name"/>
+                <Property Name="Plant" Type="Edm.String" MaxLength="4" sap:display-format="UpperCase" sap:label="Plant"/>
+                <Property Name="PlantName" Type="Edm.String" MaxLength="30" sap:label="Plant Name"/>
+                <Property Name="CompanyCode" Type="Edm.String" MaxLength="4" sap:display-format="UpperCase" sap:label="Company Code"/>
+                <Property Name="CompanyCodeName" Type="Edm.String" MaxLength="25" sap:label="Company Name" sap:quickinfo="Name of Company Code or Company"/>
+                <Property Name="AccountAssignmentCategory" Type="Edm.String" MaxLength="1" sap:display-format="UpperCase" sap:label="Account Assignment Category"/>
+                <Property Name="AcctAssignmentCategoryName" Type="Edm.String" MaxLength="20" sap:label="Account Assignment Category Name" sap:quickinfo="Account Assignment Category Description"/>
+                <Property Name="PurchaseOrderDate" Type="Edm.DateTime" Precision="0" sap:display-format="Date" sap:label="Purchase Order Date"/>
+                <Property Name="PurchaseOrderItemText" Type="Edm.String" MaxLength="40" sap:label="Short Text"/>
+                <Property Name="PurchaseOrderType" Type="Edm.String" MaxLength="4" sap:display-format="UpperCase" sap:label="Order Type" sap:quickinfo="Order Type (Purchasing)"/>
+                <Property Name="PurchaseOrderTypeName" Type="Edm.String" MaxLength="20" sap:label="Doc. Type Descript." sap:quickinfo="Short Description of Purchasing Document Type"/>
+                <Property Name="PurchaseOrderItemCategory" Type="Edm.String" MaxLength="1" sap:display-format="UpperCase" sap:label="Item Category"/>
+                <Property Name="PurgDocExternalItemCategory" Type="Edm.String" MaxLength="1" sap:display-format="UpperCase" sap:label="Item Category"/>
+                <Property Name="PurOrdItemCategoryName" Type="Edm.String" MaxLength="20" sap:label="Item Category Text"/>
+                <Property Name="PurchasingInfoRecord" Type="Edm.String" MaxLength="10" sap:display-format="UpperCase" sap:label="Purchasing info rec." sap:quickinfo="Number of purchasing info record"/>
+                <Property Name="PurchaseRequisition" Type="Edm.String" MaxLength="10" sap:display-format="UpperCase" sap:label="Purchase Requisition"/>
+                <Property Name="PurchaseRequisitionItem" Type="Edm.String" MaxLength="5" sap:display-format="NonNegative" sap:label="Purchase Requisition Item" sap:quickinfo="Item number of purchase requisition"/>
+                <Property Name="DueDateCriticality" Type="Edm.Byte"/>
+                <Property Name="DownPaymentType" Type="Edm.String" MaxLength="4" sap:display-format="UpperCase" sap:label="Down Payment" sap:quickinfo="Down Payment Indicator"/>
+                <Property Name="DownPaymentTypeName" Type="Edm.String" MaxLength="30" sap:label="Text for DP Category" sap:quickinfo="Text for Down Payment Category"/>
+                <Property Name="DownPaymentDueDate" Type="Edm.DateTime" Precision="0" sap:display-format="Date" sap:label="Due Date for DP" sap:quickinfo="Due Date for Down Payment"/>
+                <Property Name="DownPaymentPercentageOfTotAmt" Type="Edm.Decimal" Precision="5" Scale="2" sap:label="Down Payment %" sap:quickinfo="Down Payment Percentage"/>
+                <Property Name="DownPaymentAmount" Type="Edm.Decimal" Precision="16" Scale="3"/>
+                <Property Name="DownPayments" Type="Edm.Decimal" Precision="21" Scale="3"/>
+                <Property Name="DownPaymentsRequest" Type="Edm.Decimal" Precision="21" Scale="3"/>
+                <Property Name="PlannedDeliveryDuration" Type="Edm.String" MaxLength="1"/>
+                <Property Name="DeliveryInfoText1" Type="Edm.String" MaxLength="60"/>
+                <Property Name="OrderQuantity" Type="Edm.Decimal" Precision="13" Scale="3" sap:label="Order Quantity" sap:quickinfo="Purchase Order Quantity"/>
+                <Property Name="NetPriceAmount" Type="Edm.Decimal" Precision="26" Scale="3"/>
+                <Property Name="NetPriceQuantity" Type="Edm.Decimal" Precision="5" Scale="0" sap:label="Price Unit"/>
+                <Property Name="NetAmount" Type="Edm.Decimal" Precision="26" Scale="3"/>
+                <Property Name="GoodsReceiptQty" Type="Edm.Decimal" Precision="13" Scale="3"/>
+                <Property Name="GoodsReceiptAmountInCoCodeCrcy" Type="Edm.Decimal" Precision="21" Scale="5" sap:label="Delivered Value" sap:quickinfo="Value of Delivered PO Items"/>
+                <Property Name="InvoiceReceiptQty" Type="Edm.Decimal" Precision="13" Scale="3"/>
+                <Property Name="InvoiceReceiptAmount" Type="Edm.Decimal" Precision="21" Scale="3"/>
+                <Property Name="StillToBeDeliveredQuantity" Type="Edm.Decimal" Precision="13" Scale="3" sap:label="Quantity to be Delivered"/>
+                <Property Name="StillToBeDeliveredValue" Type="Edm.Decimal" Precision="21" Scale="5" sap:label="Value to be Delivered" sap:quickinfo="Value of PO Items to be Delivered"/>
+                <Property Name="StillToInvoiceQuantity" Type="Edm.Decimal" Precision="13" Scale="3" sap:label="Quantity to be Invoiced"/>
+                <Property Name="StillToInvoiceValue" Type="Edm.Decimal" Precision="21" Scale="5" sap:label="Value to be Invoiced" sap:quickinfo="Value of PO Items to be Invoiced"/>
+                <Property Name="PurchaseOrderQuantityUnit" Type="Edm.String" MaxLength="3" sap:label="Order Unit" sap:quickinfo="Purchase Order Unit of Measure" sap:semantics="unit-of-measure"/>
+                <Property Name="DocumentCurrency" Type="Edm.String" MaxLength="5" sap:label="Currency" sap:quickinfo="Currency Key" sap:semantics="currency-code"/>
+                <Property Name="OrderPriceUnit" Type="Edm.String" MaxLength="3" sap:label="Order Price Unit" sap:quickinfo="Order Price Unit (Purchasing)" sap:semantics="unit-of-measure"/>
+                <Property Name="DisplayCurrency" Type="Edm.String" MaxLength="5" sap:label="Display Currency" sap:semantics="currency-code"/>
+                <Property Name="NumberOfPurchaseOrderItems" Type="Edm.Int32"/>
+                <Property Name="PurchasingDocumentStatus" Type="Edm.String" MaxLength="1" sap:display-format="NonNegative"/>
+                <Property Name="PurchasingDocumentStatusName" Type="Edm.String" MaxLength="60"/>
+                <Property Name="DownPaymentStatus" Type="Edm.String" MaxLength="1" sap:display-format="NonNegative"/>
+                <Property Name="DownPaymentStatusName" Type="Edm.String" MaxLength="60"/>
+                <NavigationProperty Name="Parameters" Relationship="cds_zsd_dp_header.assoc_879F05CD17062E6C28928AE9EDFE4481" FromRole="ToRole_assoc_879F05CD17062E6C28928AE9EDFE4481" ToRole="FromRole_assoc_879F05CD17062E6C28928AE9EDFE4481" sap:filterable="false"/>
+            </EntityType>
+            <EntityType Name="ZI_PURORDDOWNPAYMENTMNTRParameters" sap:semantics="parameters" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="P_DisplayCurrency"/>
+                </Key>
+                <Property Name="P_DisplayCurrency" Type="Edm.String" Nullable="false" MaxLength="5" sap:parameter="mandatory" sap:label="Display Currency" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false" sap:value-list="standard" sap:semantics="currency-code"/>
+                <NavigationProperty Name="Set" Relationship="cds_zsd_dp_header.assoc_879F05CD17062E6C28928AE9EDFE4481" FromRole="FromRole_assoc_879F05CD17062E6C28928AE9EDFE4481" ToRole="ToRole_assoc_879F05CD17062E6C28928AE9EDFE4481"/>
+            </EntityType>
+            <Association Name="assoc_879F05CD17062E6C28928AE9EDFE4481" sap:content-version="1">
+                <End Type="cds_zsd_dp_header.ZI_PURORDDOWNPAYMENTMNTRParameters" Multiplicity="1" Role="FromRole_assoc_879F05CD17062E6C28928AE9EDFE4481"/>
+                <End Type="cds_zsd_dp_header.ZI_PURORDDOWNPAYMENTMNTRType" Multiplicity="*" Role="ToRole_assoc_879F05CD17062E6C28928AE9EDFE4481"/>
+            </Association>
+            <Association Name="assoc_32966B9BD999913C312A07FDC9EF23FD" sap:content-version="1">
+                <End Type="cds_zsd_dp_header.ZI_DP_HEADERType" Multiplicity="1" Role="FromRole_assoc_32966B9BD999913C312A07FDC9EF23FD"/>
+                <End Type="cds_zsd_dp_header.zi_dp_itemType" Multiplicity="*" Role="ToRole_assoc_32966B9BD999913C312A07FDC9EF23FD"/>
+            </Association>
+            <Association Name="assoc_79C755ACE17AFDFE9B9FBC5B85FC562B" sap:content-version="1">
+                <End Type="cds_zsd_dp_header.zi_dp_itemType" Multiplicity="1" Role="FromRole_assoc_79C755ACE17AFDFE9B9FBC5B85FC562B"/>
+                <End Type="cds_zsd_dp_header.ZI_DP_HEADERType" Multiplicity="*" Role="ToRole_assoc_79C755ACE17AFDFE9B9FBC5B85FC562B"/>
+            </Association>
+            <EntityContainer Name="cds_zsd_dp_header_Entities" m:IsDefaultEntityContainer="true" sap:message-scope-supported="true" sap:supported-formats="atom json xlsx">
+                <EntitySet Name="I_Currency" EntityType="cds_zsd_dp_header.I_CurrencyType" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:searchable="true" sap:content-version="1"/>
+                <EntitySet Name="ZI_DP_HEADER" EntityType="cds_zsd_dp_header.ZI_DP_HEADERType" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1"/>
+                <EntitySet Name="zi_dp_item" EntityType="cds_zsd_dp_header.zi_dp_itemType" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1"/>
+                <EntitySet Name="ZI_PURORDDOWNPAYMENTMNTRSet" EntityType="cds_zsd_dp_header.ZI_PURORDDOWNPAYMENTMNTRType" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:addressable="false" sap:content-version="1"/>
+                <EntitySet Name="ZI_PURORDDOWNPAYMENTMNTR" EntityType="cds_zsd_dp_header.ZI_PURORDDOWNPAYMENTMNTRParameters" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:content-version="1"/>
+                <AssociationSet Name="assoc_879F05CD17062E6C28928AE9EDFE4481" Association="cds_zsd_dp_header.assoc_879F05CD17062E6C28928AE9EDFE4481" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1">
+                    <End EntitySet="ZI_PURORDDOWNPAYMENTMNTR" Role="FromRole_assoc_879F05CD17062E6C28928AE9EDFE4481"/>
+                    <End EntitySet="ZI_PURORDDOWNPAYMENTMNTRSet" Role="ToRole_assoc_879F05CD17062E6C28928AE9EDFE4481"/>
+                </AssociationSet>
+                <AssociationSet Name="assoc_79C755ACE17AFDFE9B9FBC5B85FC562B" Association="cds_zsd_dp_header.assoc_79C755ACE17AFDFE9B9FBC5B85FC562B" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1">
+                    <End EntitySet="zi_dp_item" Role="FromRole_assoc_79C755ACE17AFDFE9B9FBC5B85FC562B"/>
+                    <End EntitySet="ZI_DP_HEADER" Role="ToRole_assoc_79C755ACE17AFDFE9B9FBC5B85FC562B"/>
+                </AssociationSet>
+                <AssociationSet Name="assoc_32966B9BD999913C312A07FDC9EF23FD" Association="cds_zsd_dp_header.assoc_32966B9BD999913C312A07FDC9EF23FD" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1">
+                    <End EntitySet="ZI_DP_HEADER" Role="FromRole_assoc_32966B9BD999913C312A07FDC9EF23FD"/>
+                    <End EntitySet="zi_dp_item" Role="ToRole_assoc_32966B9BD999913C312A07FDC9EF23FD"/>
+                </AssociationSet>
+            </EntityContainer>
+            <Annotations Target="cds_zsd_dp_header.ZI_PURORDDOWNPAYMENTMNTRParameters/P_DisplayCurrency" xmlns="http://docs.oasis-open.org/odata/ns/edm">
+                <Annotation Term="Common.ValueList">
+                    <Record>
+                        <PropertyValue Property="Label" String=""/>
+                        <PropertyValue Property="CollectionPath" String="I_Currency"/>
+                        <PropertyValue Property="SearchSupported" Bool="true"/>
+                        <PropertyValue Property="Parameters">
+                            <Collection>
+                                <Record Type="Common.ValueListParameterInOut">
+                                    <PropertyValue Property="LocalDataProperty" PropertyPath="P_DisplayCurrency"/>
+                                    <PropertyValue Property="ValueListProperty" String="Currency"/>
+                                </Record>
+                                <Record Type="Common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="Currency_Text"/>
+                                </Record>
+                                <Record Type="Common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="Decimals"/>
+                                </Record>
+                                <Record Type="Common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="CurrencyISOCode"/>
+                                </Record>
+                                <Record Type="Common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="AlternativeCurrencyKey"/>
+                                </Record>
+                                <Record Type="Common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="IsPrimaryCurrencyForISOCrcy"/>
+                                </Record>
+                            </Collection>
+                        </PropertyValue>
+                    </Record>
+                </Annotation>
+            </Annotations>
+            <Annotations Target="cds_zsd_dp_header.cds_zsd_dp_header_Entities" xmlns="http://docs.oasis-open.org/odata/ns/edm">
+                <Annotation Term="Common.ApplyMultiUnitBehaviorForSortingAndFiltering" Bool="true"/>
+                <Annotation Term="Aggregation.ApplySupported">
+                    <Record>
+                        <PropertyValue Property="Transformations">
+                            <Collection>
+                                <String>aggregate</String>
+                                <String>groupby</String>
+                                <String>filter</String>
+                            </Collection>
+                        </PropertyValue>
+                        <PropertyValue Property="Rollup" EnumMember="None"/>
+                    </Record>
+                </Annotation>
+            </Annotations>
+            <Annotations Target="cds_zsd_dp_header.cds_zsd_dp_header_Entities/ZI_PURORDDOWNPAYMENTMNTR" xmlns="http://docs.oasis-open.org/odata/ns/edm">
+                <Annotation Term="Capabilities.FilterRestrictions">
+                    <Record>
+                        <PropertyValue Property="NonFilterableProperties">
+                            <Collection>
+                                <PropertyPath>P_DisplayCurrency</PropertyPath>
+                            </Collection>
+                        </PropertyValue>
+                    </Record>
+                </Annotation>
+                <Annotation Term="Capabilities.NavigationRestrictions">
+                    <Record>
+                        <PropertyValue Property="RestrictedProperties">
+                            <Collection>
+                                <Record>
+                                    <PropertyValue Property="NavigationProperty" NavigationPropertyPath="Parameters"/>
+                                    <PropertyValue Property="FilterRestrictions">
+                                        <Record>
+                                            <PropertyValue Property="Filterable" Bool="false"/>
+                                        </Record>
+                                    </PropertyValue>
+                                </Record>
+                            </Collection>
+                        </PropertyValue>
+                    </Record>
+                </Annotation>
+                <Annotation Term="Capabilities.SortRestrictions">
+                    <Record>
+                        <PropertyValue Property="NonSortableProperties">
+                            <Collection>
+                                <PropertyPath>P_DisplayCurrency</PropertyPath>
+                            </Collection>
+                        </PropertyValue>
+                    </Record>
+                </Annotation>
+            </Annotations>
+            <Annotations Target="cds_zsd_dp_header.I_CurrencyType/Currency" xmlns="http://docs.oasis-open.org/odata/ns/edm">
+                <Annotation Term="Common.UnitSpecificScale" Path="Decimals"/>
+            </Annotations>
+            <atom:link rel="self" href="https://agpdevtg:44399/sap/opu/odata/sap/ZSB_DP_HEADER/$metadata" xmlns:atom="http://www.w3.org/2005/Atom"/>
+            <atom:link rel="latest-version" href="https://agpdevtg:44399/sap/opu/odata/sap/ZSB_DP_HEADER/$metadata" xmlns:atom="http://www.w3.org/2005/Atom"/>
+        </Schema>
+    </edmx:DataServices>
+</edmx:Edmx>

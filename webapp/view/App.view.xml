@@ -1,0 +1,131 @@
+<mvc:View
+    controllerName="agptgdownpayment.controller.App"
+    xmlns:html="http://www.w3.org/1999/xhtml"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:f="sap.f"
+    xmlns:tnt="sap.tnt"
+    xmlns:cr="sap.ui.core"
+    height="100%"
+>
+    <tnt:ToolPage id="toolPage">
+        <tnt:header>
+            <tnt:ToolHeader class="ccc">
+                <OverflowToolbarButton
+                    id="sideNavigationToggleButton"
+                    icon="sap-icon://menu2"
+                    iconDensityAware="false"
+                    class="sapUiTinyMarginBegin customNavBtn"
+                    type="Transparent"
+                    press="onSideNavButtonPress"
+                >
+                    <layoutData>
+                        <OverflowToolbarLayoutData priority="NeverOverflow" />
+                    </layoutData>
+                </OverflowToolbarButton>
+                <Image
+                    src="./Images/agpp.png"
+                    width="22rem"
+                    height="4rem"
+                    class="classLogo"
+                />
+                <ToolbarSpacer />
+                <Title
+                    text="{= ${navigationApps>/role} === 'Vendor' ? 'Supplier Portal Cockpit' : 'MDM Cockpit' }"
+                    wrapping="false"
+                    id="productName"
+                    level="H1"
+                    class="customTitle"
+                >
+                    <layoutData>
+                        <OverflowToolbarLayoutData priority="Disappear" />
+                    </layoutData>
+                </Title>
+                <ToolbarSpacer />
+                <ToolbarSpacer width="20px" />
+
+                <tnt:ToolHeaderUtilitySeparator />
+                <ToolbarSpacer>
+                    <layoutData>
+                        <OverflowToolbarLayoutData
+                            priority="NeverOverflow"
+                            minWidth="20px"
+                        />
+                    </layoutData>
+                </ToolbarSpacer>
+
+                <!-- Switch Button with Consistent Styling -->
+
+                <Button
+                    id="darkModeToggleButton"
+                    icon="sap-icon://dark-mode"
+                    type="Transparent"
+                    press="onToggleDarkMode"
+                    tooltip="{= ${appView>/darkMode} ? 'Switch to Light Mode' : 'Switch to Dark Mode'}"
+                />
+                <!-- Profile Avatar with Improved Size and Alignment -->
+                <Avatar
+                    id="myAvatar"
+                    src="{imageModel>/path}/images/cpy.png"
+                    displaySize="S"
+                    press="onPress"
+                    tooltip="Profile"
+                    initials="{navigationApps>/INITIAL}"
+                    class="customAvatar"
+                >
+                    <layoutData>
+                        <OverflowToolbarLayoutData priority="NeverOverflow" />
+                    </layoutData>
+                </Avatar>
+            </tnt:ToolHeader>
+        </tnt:header>
+        <!-- <tnt:sideContent>
+            <tnt:SideNavigation
+                class="abc"
+                expanded="true"
+                selectedKey="{navigationApps>/selectedKey}"
+                itemSelect=".onItemSelect"
+            >
+                <tnt:NavigationList
+                    items="{path: 'navigationApps>/navigation'}"
+                >
+                    <tnt:NavigationListItem
+                        text="{navigationApps>title}"
+                        icon="{navigationApps>icon}"
+                        enabled="{navigationApps>enabled}"
+                        expanded="{navigationApps>expanded}"
+                        items="{navigationApps>items}"
+                        key="{navigationApps>appId}"
+                    >
+                        <tnt:NavigationListItem
+                            text="{navigationApps>title}"
+                            key="{navigationApps>appId}"
+                            enabled="{navigationApps>enabled}"
+                            icon="{navigationApps>icon}"
+                        />
+                    </tnt:NavigationListItem>
+                </tnt:NavigationList>
+                <tnt:fixedItem>
+                    <tnt:NavigationList
+                        items="{path: 'navigationApps>/fixedNavigation'}"
+                    >
+                        <tnt:NavigationListItem
+                            text="{navigationApps>description}"
+                            icon="{navigationApps>icon}"
+                            key="{navigationApps>appId}"
+                        />
+                    </tnt:NavigationList>
+                </tnt:fixedItem>
+            </tnt:SideNavigation>
+        </tnt:sideContent> -->
+        <tnt:mainContents>
+            <App id="app">
+                <!-- <f:FlexibleColumnLayout
+			id="layout"
+			layout="{appView>/layout}"
+			backgroundDesign="Translucent">
+		</f:FlexibleColumnLayout> -->
+            </App>
+        </tnt:mainContents>
+    </tnt:ToolPage>
+</mvc:View>

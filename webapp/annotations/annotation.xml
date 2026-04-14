@@ -1,0 +1,106 @@
+<edmx:Edmx xmlns:edmx="http://docs.oasis-open.org/odata/ns/edmx" Version="4.0">
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_COMMON',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="com.sap.vocabularies.Common.v1" Alias="Common" />
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_UI',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="com.sap.vocabularies.UI.v1" Alias="UI" />
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_COMMUNICATION',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="com.sap.vocabularies.Communication.v1" Alias="Communication" />
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/sap/ZSB_DP_HEADER/$metadata">
+        <edmx:Include Namespace="cds_zsd_dp_header" Alias="SAP" />
+    </edmx:Reference>
+    <edmx:DataServices>
+        <Schema xmlns="http://docs.oasis-open.org/odata/ns/edm" Namespace="">
+            <Annotations Target="SAP.ZI_DP_HEADERType">
+                <Annotation Term="UI.LineItem">
+                    <Collection>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="ebeln" />
+                            <PropertyValue Property="Label" String="Purchase Order" />
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="bedat" />
+                            <PropertyValue Property="Label" String="PO Date" />
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="downpayment_type" />
+                            <PropertyValue Property="Label" String="Downpayment Type" />
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="werks" />
+                            <PropertyValue Property="Label" String="Plant" />
+                        </Record>
+                        <!-- Total PO Value -->
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="dppct" />
+                            <PropertyValue Property="Label" String="DP %" />
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="totaldownpaymentamount" />
+                            <PropertyValue Property="Label" String="Total Downpayment Amount" />
+                        </Record>
+                    </Collection>
+                </Annotation>
+                <Annotation Term="UI.SelectionFields">
+                    <Collection>
+                        <PropertyPath>ebeln</PropertyPath>
+                        <PropertyPath>werks</PropertyPath>
+                        <PropertyPath>name1</PropertyPath>
+                    </Collection>
+                </Annotation>
+            </Annotations>
+            <Annotations Target="SAP.ZI_DP_HEADERType/ebeln">
+                <Annotation Term="Common.Label" String="Purchase Order" />
+            </Annotations>
+            <Annotations Target="SAP.ZI_DP_HEADERType/werks">
+                <Annotation Term="Common.Label" String="Plant" />
+            </Annotations>
+            <Annotations Target="SAP.ZI_DP_HEADERType/name1">
+                <Annotation Term="Common.Label" String="Company" />
+            </Annotations>
+            <Annotations Target="SAP.zi_dp_itemType">
+                <Annotation Term="UI.LineItem">
+                    <Collection>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="ebelp" />
+                            <PropertyValue Property="Label" String="Item No" />
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="matnr" />
+                            <PropertyValue Property="Label" String="Material Description" />
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="wemng" />
+                            <PropertyValue Property="Label" String="Received Qty" />
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="menge" />
+                            <PropertyValue Property="Label" String="Ordered Qty" />
+                        </Record>
+                        <!-- <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="" />
+                            <PropertyValue Property="Label" String="Net Price" />
+                        </Record> -->
+                        <!-- <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="" />
+                            <PropertyValue Property="Label" String="Total Item Amount" />
+                        </Record> -->
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="dppct" />
+                            <PropertyValue Property="Label" String="DP %" />
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="dpamt" />
+                            <PropertyValue Property="Label" String="Total Down Payment" />
+                        </Record>
+                    </Collection>
+                </Annotation>
+            </Annotations>
+            <Annotations Target="SAP.zi_dp_itemType/werks">
+                <Annotation Term="Common.Label" String="Plant" />
+            </Annotations>
+        </Schema>
+    </edmx:DataServices>
+</edmx:Edmx>

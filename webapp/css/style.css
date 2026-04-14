@@ -1,0 +1,1579 @@
+/* Enter your custom styles here */
+
+/* Enter your custom styles here */
+.text-head {
+    font-size: large;
+    font-weight: 900;
+    color: blue;
+}
+
+.noWrapText {
+    white-space: nowrap;
+    margin: auto;
+}
+
+.customSimpleForm {
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+}
+
+@font-face {
+    font-family: "MetroStyle";
+    src: url("../fonts/metrostyle.txt") format("truetype");
+}
+
+.metroStyleFont {
+    font-family: "MetroStyle", sans-serif;
+    font-weight: bold;
+    font-size: medium;
+}
+
+.usermasterColo {
+    color: #ef530b;
+}
+
+.iconCustomColor .sapUiIcon {
+    color: #f7844f;
+}
+
+.noMargin {
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+.customCardMargin {
+    margin-top: 0.25rem;
+    /* Adjust as needed */
+}
+
+.customCardPadding {
+    padding: 0.25rem;
+    /* Adjust as needed */
+}
+
+.customGridList {
+    margin-bottom: 0.25rem;
+}
+
+.marginGrid {
+    margin-top: -5px;
+}
+
+.labelSize {
+    font-weight: 600;
+}
+
+.title {
+    color: #f7844f;
+    font-size: x-large;
+}
+
+.marginTopZero {
+    margin-top: 0;
+    padding-top: 0;
+}
+
+.scrollableList {
+    height: 150px;
+    /* Adjust the height as needed */
+    overflow-y: auto;
+}
+
+.vaibhav {
+    color: blue;
+}
+
+.testmargin {
+    margin-top: -9px;
+}
+
+.marginRight {
+    margin-right: -9px;
+}
+
+.smallText {
+    font-size: xx-large;
+    color: #f7844f;
+}
+
+.password-input-container {
+    position: relative;
+}
+
+.password-visibility-toggle {
+    position: absolute;
+    top: 18px;
+    right: 10px;
+    transform: translateY(-50%);
+    cursor: pointer;
+}
+
+.errorTextPassword {
+    font-size: 12px;
+    color: red !important;
+    font-weight: 510;
+}
+
+.marginZero {
+    margin-left: -10px;
+    margin-right: -15px;
+}
+
+.sapMTableTHead {
+    color: #ef530b;
+}
+
+.text-head {
+    font-size: large;
+    font-weight: 900;
+}
+
+#__bar0-content {
+    background-color: white;
+    border: none;
+    outline: none;
+}
+
+.smallText {
+    font-size: 0.825rem;
+    /* Adjust the size as needed */
+}
+
+.smallTextComponents {
+    font-size: 0.7rem;
+}
+
+.smallTextStores {
+    font-size: 0.8rem !important;
+}
+
+/* project application first panel icon tab filter   */
+#mainSplitter-splitbar-0 {
+    display: none;
+}
+
+#detailsPanelss-content {
+    padding: 0px !important;
+}
+
+.custom-selected-item {
+    background-color: #f5f5f5;
+    /* Light background for selected item */
+    border-left: 4px solid orange;
+    /* Highlight border */
+    font-weight: bold;
+    /* Bold text for emphasis */
+}
+
+.phoneIcon {
+    color: #ef6638;
+}
+
+/* project application- collapsed screen text */
+.largeTextIcon {
+    font-size: 0.725rem;
+}
+
+#table-uploadSet-projects {
+    padding: 0px !important;
+}
+
+/* project application- collapsed second panel Assets screen text */
+.detailedAssetsPart {
+    font-size: 0.7rem;
+}
+
+.__bar4-content {
+    background-color: transparent;
+}
+
+/* panel size reducing for assetsIcon */
+.sapMPanelBGSolid {
+    padding: 0px !important;
+}
+
+.basicProjectDetail {
+    padding: 10px;
+}
+
+/* project application-  */
+
+.mapIframe {
+    outline: none;
+    border: none;
+}
+
+.assetsListVbox {
+    border-radius: 1rem;
+    border-color: black;
+    box-shadow: 0 0 0.125rem 0 rgba(252, 201, 49, 0.2),
+        0 0.125rem 0.25rem 0 rgba(34, 53, 72, 0.2);
+}
+
+.customListAssets:focus,
+.customListAssets {
+    outline: none !important;
+    border-bottom: none !important;
+    background: none !important;
+}
+
+.assetsListVbox:focus {
+    outline: 0.125rem solid #0032a5;
+    /* outline-offset: calc(-0.125rem - 0.0625rem); */
+}
+
+.assetsListVboxSelected {
+    outline: 2px solid blue;
+}
+
+/* Password icon in Change Password Fragment */
+
+.password-input-container {
+    position: relative;
+}
+
+.password-visibility-toggle {
+    position: absolute;
+    top: 18px;
+    right: 10px;
+    transform: translateY(-50%);
+    cursor: pointer;
+}
+
+.errorTextPassword {
+    font-size: 12px;
+    color: red;
+    font-weight: 510;
+}
+
+/* dashboard app-first card */
+#__card0 {
+    width: 100%;
+    /* height: 355px; */
+}
+
+/* user profile avatar file uploader hiding fn */
+#fileUploader,
+#fileUploaderEdit,
+#fileUploaderCreateVendor {
+    display: none;
+}
+
+.hideUploader {
+    display: none;
+}
+
+#dailogCreateUser {
+    background-color: aliceblue;
+}
+
+/* administrator user image  */
+.userImg {
+    border-radius: 50%;
+}
+
+/* user assignment in project app */
+.userAssignmentDialog,
+#userAssignmentDialog1-cont {
+    overflow: hidden !important;
+}
+
+.customList {
+    height: 400px;
+    overflow-y: auto;
+    padding-bottom: 45px;
+}
+
+.defaultButton {
+    background-color: transparent;
+    font-style: inherit;
+    rotate: 90deg;
+}
+
+.defaultButton span {
+    border: none !important;
+    border-radius: 5px !important;
+    background: transparent;
+    font-size: 14px !important;
+}
+
+.selectedItemTile {
+    background-color: #fef0ea;
+}
+
+.defaultButton span::before {
+    outline: none !important;
+    border: none !important;
+    text-shadow: none !important;
+}
+
+.defaultButton:active,
+.defaultButton span:active {
+    background-color: transparent !important;
+}
+
+/* Projects - Stores */
+.defaultButtonState {
+    width: 100px;
+    border-radius: 5px !important;
+    background-color: #e5e4e2;
+    margin: 0px 0px;
+    margin-right: 20px;
+}
+
+.defaultButtonState span {
+    border: none !important;
+    border-radius: 5px !important;
+    background: #e5e4e2 !important;
+    color: black !important;
+    /* text color */
+}
+
+.defaultButtonState span::before {
+    outline: none !important;
+    border: none !important;
+    text-shadow: none !important;
+}
+
+.selectedButton {
+    background-color: #f59942 !important;
+    /* Selected background color */
+    color: white;
+    /* Selected text color */
+}
+
+.selectedButton span {
+    background: #f59942 !important;
+    color: white !important;
+}
+
+/* store components in project app */
+.componentsStores {
+    box-shadow: 0px 1px 6px 0px rgba(0, 0, 0, 0.3);
+}
+
+.boldText {
+    font-weight: 800;
+}
+
+.sapSuiteUiCommonsImageEditorContainerPanel {
+    display: none;
+}
+
+/* panel scrollbar in projects application */
+.thin-scrollbar {
+    scrollbar-color: auto !important;
+}
+
+/* filter count icon in projects application */
+.filterBadge {
+    background-color: red;
+    color: RED;
+    border-radius: 50%;
+    padding: 0.3rem 0.3rem;
+    font-size: 0.8rem;
+    position: absolute;
+    top: 0px;
+    right: -3px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Panel 3 list item in project application */
+
+.previewBox,
+.previewBoxActivity {
+    padding: 5px;
+
+    border-radius: 8px;
+}
+
+.previewItem,
+.previewItemActivity {
+    padding: 10px;
+
+    border: 1px solid #ccc;
+
+    border-radius: 8px;
+
+    margin-bottom: 20px;
+
+    transition: box-shadow 0.3s ease-in-out;
+}
+
+.previewItem:hover,
+.previewItemActivity:hover {
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.previewTitle {
+    font-size: 14px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 12px;
+}
+
+.previewContent {
+    margin-top: 8px;
+}
+
+.previewText {
+    font-size: 12px;
+    color: #666;
+    line-height: 1.6;
+}
+
+.previewTextHintInfo {
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 1.6;
+}
+
+.ProductList {
+    margin: 20px 0px;
+}
+
+/* Panel 1 alternate VBOX styling */
+
+.objectNumberCount {
+    min-width: 1rem;
+    max-width: 2.5rem;
+    background: #f38357;
+    text-align: center;
+    border-radius: 50%;
+    margin: 0px;
+    height: 17px;
+    display: flex;
+    padding: 3px;
+    font-weight: 500;
+    font-size: 11px;
+    align-items: center;
+    justify-content: center;
+    align-content: center !important;
+    color: white !important;
+}
+
+.objectNumberCountVbox {
+    position: absolute;
+    top: 25px;
+    right: 15px;
+}
+
+.objectNumberCountexpand {
+    height: 20px !important;
+}
+
+.VboxSmallContainer {
+    position: relative;
+}
+
+.middleText {
+    text-align: center !important;
+    margin: 10px 0px;
+}
+
+.textBold {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.qcstatustext,
+.dateText {
+    font-size: 0.8em;
+}
+
+.objectNumVbox {
+    position: absolute;
+    top: 50%;
+    right: -5%;
+}
+
+#assetListItem-content {
+    overflow: hidden !important;
+    padding-bottom: 50px;
+}
+
+.filterBadgeQC {
+    height: 9px;
+
+    /* background: #ffffff; */
+    border-radius: 50%;
+    /* padding: 0.5rem 0.56rem; */
+    text-wrap: nowrap;
+    font-size: 0.5rem;
+    font-weight: 900;
+    position: absolute;
+    top: 16px;
+    touch-action: none;
+    cursor: pointer;
+    /* width: 37px;*/
+    color: #0070f2;
+    right: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* project Stores Page */
+.projectStorePage {
+    overflow: hidden !important;
+}
+
+.searchFieldHeight {
+    height: 28px !important;
+}
+
+#iconTabBar,
+.iconTabBar {
+    background-color: white !important;
+}
+
+.tableContainer {
+    overflow-y: hidden;
+    overflow-x: auto;
+    background-color: white;
+    box-shadow: 16px 20px 50px -45px rgba(0, 0, 0, 0.75);
+}
+
+/* Stores Page Application */
+.storesScrollContainer {
+    background-color: white;
+}
+
+/* .storesDepTable{
+    padding-bottom: 10px;
+} */
+
+/* .sapMPageHeader, .sapTntNL{
+    background-color: #f38357;
+}
+ .abc{
+    background-color: #f38357 !important;
+} */
+/* .ccc{
+    background-color: #f2662c !important;
+} */
+
+.new {
+    background-color: #0032a5;
+}
+
+/* Sanjay */
+
+/* For Secondary key */
+.sapTntNLISecondLevel {
+    margin-left: 0.5rem;
+}
+
+/* For Icons */
+.sapMBtnIconLeft,
+.sapMSLITitle,
+.sapMGrowingListDescription.sapMSLIDescription {
+    color: #ef6638 !important;
+}
+
+/* For Emphasized buttons (Go) */
+.sapMBtnEmphasized {
+    background-color: #ef6638 !important;
+    border: none !important;
+    color: white !important;
+}
+
+/* Style the button content to ensure text color remains white */
+.sapMBtnEmphasized .sapMBtnContent {
+    color: white !important;
+}
+
+/* Style the inner part of the button to maintain consistency */
+.sapMBtnEmphasized .sapMBtnInner {
+    color: white !important;
+}
+
+/* For Selected key */
+.sapTntNLISelected {
+    background-color: #feede2 !important;
+}
+
+/* For Seleted Key  */
+.sapTntNLISelected .sapTntNLIText {
+    color: #ef6638 !important;
+}
+
+.sapTntNLISelected .sapUiIcon {
+    color: #ef6638 !important;
+}
+
+/* For Dot */
+.sapTntNLISelectionIndicator {
+    color: #ef6638 !important;
+}
+
+/* For All text */
+.sapMBtnText {
+    color: #ef6638 !important;
+}
+
+/* For Avatar */
+.sapFAvatar.sapFAvatarColorAccent6 {
+    background-color: #feede2 !important;
+    color: #ef6638 !important;
+    border-color: #ef6638 !important;
+}
+
+.sapMFocusable,
+.sapMBtnHoverable {
+    border-color: #ef663800 !important;
+}
+
+/* For table select secondary */
+.sapMLIBSelected+.sapMListTblSubRow,
+.sapMLIBSelected.sapMListTblRowAlternate+.sapMListTblSubRow {
+    background-color: #feede2 !important;
+}
+
+.sapMFocusable:focus,
+.sapMBtnHoverable:focus {
+    border-color: #ef663800 !important;
+    outline: none !important;
+}
+
+.sapMBtnContent {
+    color: #ef6638 !important;
+}
+
+.sapMBtnInner {
+    color: white !important;
+}
+
+.sapMBtnInner.sapMBtnHoverable.sapMFocusable.sapMBtnIconFirst.sapMToggleBtnPressed.sapMBtnTransparent {
+    background-color: #fcdcca !important;
+}
+
+/* Remove focus styles globally */
+.sapMBtn:focus>.sapMFocusable:not(.sapMBadgeIndicator):before {
+    border-color: #ef6638 !important;
+}
+
+.sapMRbSel .sapMRbBInn {
+    fill: #ef6638 !important;
+}
+
+.sapMRbBInn:hover {
+    background-color: #ffeee3 !important;
+}
+
+/* .sapMRbB,
+ .sapMRbHoverable{
+    background-color: #ffeee3 !important;
+} */
+
+.sapMLIB.sapMLIBSelected {
+    border-bottom: 0.0625rem solid #ef6638 !important;
+    background-color: #eaecee !important;
+}
+
+.sapMTableTBody:not(.sapMListTblHasPopin)>.sapMLIBSelected,
+.sapMTableTBody.sapMListTblHasPopin>.sapMLIBSelected+.sapMListTblSubRow {
+    box-shadow: none;
+}
+
+.sapMRb:focus:before {
+    border: #ef6638;
+}
+
+.sapFDynamicPageTitle,
+.sapFDynamicPageT1tleFocus {
+    outline: #ef6638 !important;
+}
+
+/* Custom focus style for the specific elements */
+.sapMRb.sapMRbSel.sapMLIBSelectS:focus::before,
+.saspMRbB.sapMRbHoverable:focus::before,
+.sapMRbB:focus::before {
+    outline: 2px solid #f59166 !important;
+    /* Adds an orange outline on focus */
+    box-shadow: none !important;
+    /* Removes default shadow, if any */
+}
+
+.sapMFocus:focus {
+    outline: #ef6638 !important;
+}
+
+.sapTntNLI:not(.sapTntNLIDisabled).sapTntNLISelected::before {
+    outline: none;
+}
+
+.sapMInputFocus:focus {
+    outline: #ef6638 !important;
+}
+
+.sapUiLocalBusyIndicatorAnimation>div::before {
+    background: #ef6638 !important;
+}
+
+.sapFCardHeader.sapFCardHeaderHasIcon {
+    background-color: #ef6638 !important;
+}
+
+/* Table Header */
+.sapMTableTH {
+    background-color: #fef0ea !important;
+}
+
+/* Text color */
+.sapUiTableHeaderDataCell .sapMLabel,
+.sapMListTbl .sapMColumnHeader .sapMLabel,
+.sapUiTableHeaderDataCell .sapMText,
+.sapMColumnHeader .sapMText {
+    color: rgb(0, 0, 0) !important;
+}
+
+/* Table Header Hover  ----------------------  */
+/* .sapMColumnHeaderActive:hover {
+    background-color: #fabe9b !important;
+} */
+
+/* For Icon tab bar */
+.sapMITBFilterDefault {
+    color: #ef6638 !important;
+    border-color: #ef6638 !important;
+}
+
+/* For Icon tab bar (Border) */
+.sapMITH .sapMITBSelected .sapMITBContentArrow::after {
+    background: #ef6638;
+}
+
+/* Icon tab bar */
+.sapMITBTextOnly .sapMITBFilterDefault.sapMITBSelected .sapMITBText {
+    color: #ef6638 !important;
+}
+
+.sapMITHTextContent::after {
+    color: #ef6638 !important;
+}
+
+.sapMITBFilterWrapper:hover {
+    color: #ed734a !important;
+}
+
+/* Icon tab bar hover */
+.sapMITBFilterWrapper:hover .sapMITHTextContent {
+    color: #ed734a !important;
+}
+
+/* For Focus */
+/* .sapMITBInLine.sapMITBTextOnly .sapMITBHead .sapMITBVertical.sapMITBFilter:focus {
+    outline: #ed734a !important;
+} */
+
+/* .sapMITBInLine.sapMITBTextOnly .sapMITBHead .sapMITBVertical.sapMITBFilter {
+    outline: #ed734a !important;
+} */
+
+/* ---------------------------------------------------------------- ICONS ----------------------------------------------------------------------- */
+
+@font-face {
+    font-family: "icomoon";
+    src: url("../icons/icons.woff") format("woff");
+}
+
+[class^="icon-"],
+[class*=" icon-"] {
+    font-family: "icomoon";
+}
+
+.formattedTextWrapping {
+    word-wrap: break-word;
+    white-space: normal;
+    overflow-wrap: break-word;
+}
+
+/* field user filter button in activity */
+.filterBtnField {
+    margin-top: 5px;
+    background-color: #f38357 !important;
+    color: white !important;
+}
+
+.filterBtnField span {
+    background: #f38357 !important;
+    color: white !important;
+    /* text color */
+}
+
+/* bottom to top button */
+.toTop {
+    position: fixed;
+    bottom: 35px;
+    right: 20px;
+    background: #ef6638;
+    border-radius: 20px;
+    z-index: 1000;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.toTop span {
+    background: #ef6638 !important;
+    border-radius: 20px;
+    border: none !important;
+}
+
+.toTop span span {
+    color: white !important;
+}
+
+.toTop span::before {
+    outline: none !important;
+    border: none !important;
+    text-shadow: none !important;
+}
+
+.toTop:active,
+.toTop span:active,
+.toTop span span:active,
+.toTop span span:hover,
+.toTop span span::before .toTop:hover {
+    background-color: #ef6638 !important;
+}
+
+/* Activity form Edit Fild Details */
+
+.formWidgetHbox {
+    padding: 3px;
+    align-items: center;
+    color: #575962;
+    background-color: #ede4e43d;
+    border: 1px solid #e1dbdb;
+    border-radius: 20px;
+    transition: transform 0.3s ease;
+}
+
+.formWidgetHbox:hover {
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    background-color: white;
+    transition: transform 0.3s ease;
+    transform: scale(1.06);
+}
+
+.formWidgetsText {
+    font-weight: 700;
+    margin-top: 5px;
+}
+
+.formWidgetHbox:hover .formWidgetsText {
+    color: #ef6638;
+    transition: transform 0.3s ease;
+}
+
+.formWidgetHbox:hover .formWidgetsIcon {
+    transform: scale(1.2);
+    transition: transform 0.3s ease;
+}
+
+.mandatoryField {
+    margin-left: 5px;
+    color: red;
+    margin-bottom: 12px;
+}
+
+.actionIcon {
+    display: none !important;
+}
+
+.previewItemActivity:hover .actionIcon {
+    display: inline-block !important;
+}
+
+.previewItemActivityStatic {
+    padding: 2px;
+    border: 1px solid #ccc;
+    transition: box-shadow 0.3s ease-in-out;
+}
+
+.previewItemActivityStatic:hover {
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.ActFieldVbox {
+    background-color: #f38357 !important;
+}
+
+.ActFieldVbox .listItemsActivity {
+    color: white !important;
+}
+
+/* for activity field Details  */
+.tableHeadingList {
+    background-color: rgb(72, 171, 247) !important;
+}
+
+.tableBreakList {
+    background-color: #ffeee3 !important;
+}
+
+.headingTitle {
+    color: white !important;
+}
+
+.tableBreakText {
+    font-weight: 600;
+}
+
+.RegisterPendingTable {
+    margin: 0 -20px;
+}
+
+.classmarginForm {
+    margin-bottom: 4px;
+}
+
+.text-colorform {
+    color: #000000;
+}
+
+.noMarginTable {
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+}
+
+.uppercaseText {
+    text-transform: uppercase;
+}
+
+.blockedVendorLabels {
+    text-align: left;
+    width: 100%;
+    /* Ensures the label takes the full width */
+}
+
+/* CSS to reduce font size for the table */
+.smallFontTable .sapMText {
+    font-size: 10px !important;
+    /* Adjust the size as per your requirement */
+}
+
+.smallFontTable .sapMLabel {
+    font-size: 10px !important;
+    /* Adjust the size of labels */
+}
+
+.smallFontTable .sapMColumnListItem {
+    font-size: 10px !important;
+    /* Adjust the size of list item text */
+}
+
+/* Dynamic page padding */
+
+.sapFDynamicPage-Std-Tablet .sapFDynamicPageContent,
+.sapFDynamicPage-Std-Tablet .sapFDynamicPageContentFitContainer {
+    padding: 0.7rem 1rem 0 1rem;
+}
+
+/* Selected Table Focus */
+.sapMLIBFocusable:focus,
+.sapMTblCellFocusable:focus {
+    outline: 0.125rem solid #ef6638 !important;
+}
+
+/* .sapMTableRowCustomFocus:focus>:not(.sapMListTblDummyCell:last-child),
+.sapMTableRowCustomFocus:focus+.sapMListTblSubRow>.sapMListTblSubRowCell {
+    outline: .125rem solid #ef6638 !important;
+    position: relative
+} */
+
+.sapMInputBaseInner:not(.sapMInputBaseReadonlyWrapper):not(.sapMInputBaseContentWrapperState):focus {
+    border-color: #ef6638 !important;
+}
+
+/* Left Padding for title */
+.sapMTitle.sapMTitleStyleAuto.sapMTitleNoWrap.sapUiSelectable.sapMTitleMaxWidth.sapMBarChild {
+    padding-left: 10px;
+}
+
+/* Object Page Tab Bar  */
+.sapUiSizeCompact .sapUxAPAnchorBar .sapUxAPAnchorBarButton.sapUxAPAnchorBarButtonSelected .sapMSB.sapMSBTransparent::after,
+.sapUxAPAnchorBar .sapUxAPAnchorBarButton.sapUxAPAnchorBarButtonSelected .sapMSB.sapMSBTransparent::after {
+    background-color: #ef6638 !important;
+}
+
+/* Object Page Tab Bar  */
+.sapUiSizeCompact .sapUxAPAnchorBar .sapUxAPAnchorBarButton.sapUxAPAnchorBarButtonSelected .sapMBtnDefault .sapMBtnContent::after,
+.sapUxAPAnchorBar .sapUxAPAnchorBarButton.sapUxAPAnchorBarButtonSelected .sapMBtnDefault .sapMBtnContent::after {
+    background-color: #ef6638 !important;
+}
+
+.uploadBtn {
+    position: fixed;
+    top: 22px;
+    right: 30px;
+}
+
+.boldText {
+    font-weight: 600;
+}
+
+.blackedBtn {
+    border-radius: 2px;
+    text-align: center !important;
+    background: #ff5200eb;
+    padding: 4px 7px 4px 20px;
+}
+
+.blackedBtn span {
+    color: white !important;
+}
+
+.blackedBtn::before {
+    content: "";
+    position: absolute;
+    background: white;
+    width: 2px;
+    top: 7px;
+    bottom: -7px;
+    border-radius: 50%;
+    /* min-width: 12px; */
+    height: 9%;
+    /* top: 0; */
+    left: 15px;
+    padding: 3px;
+}
+
+.horizontalText {
+    background: #00000029;
+    width: 100%;
+    border: 1px solid #00000000;
+}
+
+.blockedVendorLabels {
+    font-weight: 600;
+    width: 7rem;
+    margin-left: 1rem;
+}
+
+/* .border{
+    border: 2px solid black; 
+    margin-left: 0 !important;
+    margin-right: -5px;
+    padding: -10px;
+} */
+
+.sapMOHR.sapMOHRBgTranslucent {
+    margin-left: -3rem;
+    margin-top: -2rem;
+}
+
+.basicBorder {
+    margin-top: 1rem;
+}
+
+.redclass::before,
+.greenclass::before,
+.yellowclass::before {
+    content: "●";
+    /* Dot symbol */
+    font-size: 1rem;
+    /* Adjust the size of the dot */
+    margin-right: 0.5rem;
+    /* Space between the dot and the text */
+    vertical-align: middle;
+    /* Align dot vertically with the text */
+}
+
+.redclass::before {
+    color: red;
+    /* Red dot for 'Deleted' */
+}
+
+.greenclass::before {
+    color: green;
+    /* Green dot for 'ACTIVE' */
+}
+
+.yellowclass::before {
+    color: yellow;
+    /* Yellow dot for 'INACTIVE' */
+}
+
+.no-wrap {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.fixedCard {
+    width: 300px;
+    /* Fixed width for each card */
+    height: 350px;
+    /* Fixed height for each card */
+    box-sizing: border-box;
+    /* Ensures padding is included in the size */
+    overflow: hidden;
+    /* Prevent overflow of content */
+}
+
+.chartTitle {
+    font-size: small;
+    margin-right: 12rem;
+}
+
+.chartTitle1 {
+    font-size: small;
+    margin-right: 14vw;
+}
+
+.chartTitle2 {
+    font-size: small;
+    margin-right: 8.5rem;
+}
+
+.marginStart {
+    margin-left: 10rem;
+    display: block;
+    margin-top: -1rem;
+}
+
+.marginBtn {
+    margin-left: 27rem;
+}
+
+/* .sapUiCompFilterBar {
+    margin-left: -13px;
+    margin-right: -12px;
+} */
+
+.customSelect .sapMSlt {
+    background-color: #f4f4f4;
+    /* Light grey background */
+    border: 1px solid #d1d1d1;
+    /* Light border */
+    border-radius: 5px;
+    /* Rounded corners */
+    padding: 5px 10px;
+    /* Padding inside */
+    font-weight: bold;
+    color: #ef6638;
+    /* Custom text color */
+}
+
+.customSelect .sapMSltLabel {
+    color: #ef6638 !important;
+    /* Ensures the text color is applied */
+}
+
+.customSelect .sapMSltArrow {
+    color: #ef6638;
+    /* Blue arrow */
+}
+
+.customSelect .sapMSltPressed {
+    background-color: #e0e0e0;
+    /* Slightly darker when clicked */
+}
+
+.customSelect .sapMSltItem {
+    color: #ef6638 !important;
+    /* Text color for dropdown items */
+}
+
+/* new  */
+.profileDialog {
+    border-radius: 12px;
+    box-shadow: 0px 6px 12px rgba(0, 0, 0, 0.15);
+    padding: 20px;
+}
+
+.profileContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 15px;
+    background-color: #f8f9fa;
+    border-radius: 8px;
+}
+
+.userAvatar {
+    border: 3px solid #007aff;
+}
+
+.profileName {
+    font-size: 1.3rem;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.profileRole {
+    font-size: 1rem;
+    color: green;
+    margin-top: 4px;
+}
+
+.profileDetails {
+    padding: 15px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0px 3px 6px rgba(0, 0, 0, 0.1);
+}
+
+.profileLabel {
+    font-weight: bold;
+    width: 100px;
+    color: #555;
+}
+
+.profileValue {
+    color: #333;
+}
+
+.editButton {
+    background-color: #ff5722;
+    color: white;
+    border-radius: 6px;
+}
+
+.closeButton {
+    color: #666;
+}
+
+.hiddenDatePicker {
+    position: absolute;
+    left: -9999px;
+    visibility: hidden;
+}
+
+#__image0 {
+    margin-left: -41px;
+}
+
+.changedField {
+    background-color: #ed7e0f !important;
+    /* Light Red Background */
+    border: 2px solid red !important;
+    /* Red Border */
+}
+
+.required-asterisk {
+    color: red;
+}
+
+.balancePage {
+    background-image: url("../Images/BCLImage.png");
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: 50%;
+    /* 🔽 Smaller image */
+    background-color: #ffffff;
+    height: 100vh;
+}
+
+.balanceContent {
+    height: 100vh;
+}
+
+.downloadBtn:hover {
+    background-color: #d6541b;
+    transform: translateY(-2px);
+    box-shadow: 0px 6px 12px rgba(0, 0, 0, 0.2);
+}
+
+.topControls {
+    margin-bottom: 4rem;
+}
+
+.downloadBtn {
+    padding: 0.5rem 1.5rem;
+    font-weight: bold;
+    font-size: 1rem;
+    border-radius: 10px;
+    background-color: #f16522;
+    color: white;
+}
+
+.customSmartFilterBar {
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+.smartFilterRow .filterField {
+    margin-right: 1rem;
+    margin-left: 2rem;
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+}
+
+.smartFilterRow .goButtonBox {
+    padding-top: 0.4rem;
+    /* Align Go button vertically */
+    margin-right: 1rem;
+}
+
+/* General Header Styling */
+.customTitle {
+    font-size: 24px !important;
+    font-weight: 600 !important;
+    margin-bottom: 0 !important;
+    text-align: left !important;
+    letter-spacing: 0.5px !important;
+}
+
+.customTitle::after {
+    content: "";
+    display: block;
+    width: 50px;
+    height: 3px;
+    margin-top: 5px;
+}
+
+/* Logo Styling */
+.classLogo {
+    margin-right: 10px !important;
+    vertical-align: middle !important;
+}
+
+/* Utility Button Styling (Switch Button) */
+.customUtilityButton {
+    padding: 8px !important;
+    margin-right: 10px !important;
+    height: 60px !important;
+    /* Consistent height */
+    width: 60px !important;
+    /* Consistent width */
+}
+
+.customUtilityButton .sapMBtnInner {
+    background: transparent !important;
+    border: none !important;
+}
+
+.customUtilityButton:hover .sapMBtnInner {
+    background: #f5f5f5 !important;
+    /* Subtle hover effect */
+}
+
+/* Avatar Styling */
+.customAvatar {
+    margin-left: 10px !important;
+    height: 40px !important;
+    /* Match button height */
+    width: 40px !important;
+    /* Match button width */
+}
+
+.customAvatar .sapMAvatarInner {
+    font-size: 16px !important;
+    /* Adjust initials font size */
+}
+
+/* Responsive Adjustments */
+@media (max-width: 600px) {
+    .customTitle {
+        font-size: 20px !important;
+    }
+
+    .customTitle::after {
+        width: 40px;
+    }
+
+    .customUtilityButton,
+    .customAvatar {
+        height: 36px !important;
+        width: 36px !important;
+    }
+}
+
+
+
+.switchVendorPopover .sapMPopoverScroll {
+    padding: 15px;
+    background: #f5f7fa;
+    /* Light background for modern look */
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    /* Subtle shadow */
+}
+
+.popoverTitle {
+    font-size: 18px !important;
+    color: #1a3c34 !important;
+    /* Dark teal from Think Gas branding */
+    font-weight: 600 !important;
+    padding: 5px 0;
+}
+
+.profileHeader {
+    margin-bottom: 15px;
+    padding: 10px;
+    background: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    align-items: center;
+}
+
+.profileAvatar {
+    margin-right: 12px !important;
+    border: 2px solid #f28c38;
+    /* Orange border for accent */
+}
+
+.profileDetails {
+    flex-grow: 1;
+}
+
+.profileEmail {
+    font-size: 14px !important;
+    color: #444444 !important;
+    font-weight: 500 !important;
+    margin-bottom: 2px;
+}
+
+.profileOrgName {
+    font-size: 16px !important;
+    color: #1a3c34 !important;
+    font-weight: 600 !important;
+    margin-bottom: 2px;
+}
+
+.profileVendorCode {
+    font-size: 13px !important;
+    color: #666666 !important;
+    font-style: italic !important;
+}
+
+.vendorSelect {
+    margin-bottom: 10px;
+    border-radius: 6px;
+    background: #ffffff;
+    padding: 5px;
+    border: 1px solid #e0e0e0;
+    /* Light border for definition */
+}
+
+.vendorSelect .sapMSelectList {
+    border-radius: 6px;
+}
+
+@media (max-width: 600px) {
+    .switchVendorPopover {
+        width: 90% !important;
+        max-height: 80vh !important;
+        overflow-y: auto;
+    }
+
+    .profileHeader {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .profileAvatar {
+        margin-right: 0 !important;
+        margin-bottom: 10px !important;
+    }
+
+    .profileDetails {
+        text-align: center;
+    }
+
+    .vendorCodeHighlight {
+        color: #0070f2;
+        /* Fiori blue */
+        font-weight: bold;
+        font-size: 1.1rem;
+    }
+
+}
+
+.noWrapStatus {
+    white-space: nowrap;
+}
+
+/* Selected row background */
+/* .sapMTableRow.sapMLIBSelected {
+    background-color: #e6fff2 !important;
+}
+
+/* Hover on selected row */
+/* .sapMTableRow.sapMLIBSelected:hover {
+    background-color: #d9ffec !important;
+} */
+
+/* Selected row (normal) */
+/* .sapMTable .sapMLIB.sapMLIBSelected {
+    background-color: #e6fff2 !important;
+} */
+
+/* Selected row on hover */
+.selRow {
+    background-color: #d9ffec !important;
+
+}
+
+/* Remove blue left border */
+/* .sapMTable .sapMLIB.sapMLIBSelected::before {
+    background-color: transparent !important;
+} */
+.sapUiCompSmartTable .sapMLIB.sapMLIBSelected::before {
+    background-color: transparent !important;
+}
+
+.sapUiCompSmartTable .sapMLIB.sapMLIBSelected {
+    background-color: #fff2ea !important;
+    border-color: #fcdcca;
+    border: #e6fff2;
+
+}
+
+.myCustomUnboldTitle .sapMTitleStyleH6,
+.myCustomUnboldTitle.sapMTitle {
+    font-weight: normal !important;
+    font-size: 0.1rem;
+    /* Adjust size as needed */
+}
+
+.myHeaderSubtitleText {
+    font-size: 1.25rem !important;
+    /* Increases size slightly above standard */
+    font-weight: 400 !important;
+    /* Force unbold (Normal weight) */
+    color: #32363a;
+    /* Standard Fiori text color */
+    padding-left: 0.25rem;
+}
+
+.sapMVarMngmt .sapMTitle.sapMVarMngmtTitle {
+    color: #ef6638 !important;
+    text-shadow: 0 0 .125rem #fff;
+}
+
+
+.sapMITBSelected .sapMITBFilterDefault {
+    background: #fef0ea !important;
+    color: #fff;
+}
+
+.sapMLnk {
+    color: #ef6638 !important;
+    text-shadow: 0 0 .125rem #fff;
+}
+
+.sapFDynamicPageTitle,
+.sapFDynamicPageTitleWrapper.sapFDynamicPageTitleSnapped>.sapFDynamicPageTitle {
+    padding-bottom: 0rem !important;
+}
+
+.sapMListShowSeparatorsAll .sapMLIBShowSeparator:last-child>td:not(.sapMListTblDummyCell),
+.sapMListShowSeparatorsAll .sapMListTblSubRow:last-child>td:not(.sapMListTblDummyCell) {
+    border-bottom: 0 !important;
+}
+
+
+span.sapMBtnInner.sapMBtnEmphasized .sapUiIcon, span.sapMBtnInner.sapMBtnEmphasized .sapMBtnIcon {
+    color: #fff !important;
+}
+
+.sapMTableTBody:not(.sapMListTblHasPopin)>.sapMLIBSelected:last-child, .sapMTableTBody.sapMListTblHasPopin>.sapMLIBSelected+.sapMListTblSubRow:last-child {
+    box-shadow: inset 0 -0.125rem #e9ccc2 !important;
+}
